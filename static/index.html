@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Financial Advisor</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">$</span>
+    <div>
+      <h1>AI Financial Advisor</h1>
+      <p>Multi-agent risk, budget &amp; emergency-fund planning</p>
+    </div>
+  </div>
+</header>
+
+<main class="layout">
+
+  <!-- LEFT: profile picker -->
+  <section class="panel profiles-panel">
+    <h2>Customer Profiles</h2>
+    <p class="hint">Select a profile to view their situation.</p>
+    <div id="profileList" class="profile-list">
+      <div class="skeleton">Loading profiles…</div>
+    </div>
+  </section>
+
+  <!-- MIDDLE: selected profile detail -->
+  <section class="panel detail-panel">
+    <div id="profileDetail" class="empty-state">
+      <div class="empty-icon">👈</div>
+      <p>Pick a customer from the left to see their financial snapshot.</p>
+    </div>
+  </section>
+
+  <!-- RIGHT: advisor report -->
+  <section class="panel report-panel">
+    <div id="reportArea" class="empty-state">
+      <div class="empty-icon">📊</div>
+      <p>Your AI advisor's report will appear here.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  Pydantic AI Capstone 2 — Agent Delegation demo
+</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
